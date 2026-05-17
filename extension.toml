@@ -1,0 +1,11 @@
+id = "sugarcube"
+name = "SugarCube"
+version = "0.1.0"
+schema_version = 1
+authors = ["Hypersonic Popcorn <you@example.com>"]
+description = "SugarCube v2 / Twee3 language support for Zed"
+repository = "https://github.com/Hypersonic-Popcorn/zed-sugarcube"
+
+[grammars.sugarcube]
+repository = "https://github.com/Hypersonic-Popcorn/tree-sitter-sugarcube"
+rev = "a0bf7f8"
